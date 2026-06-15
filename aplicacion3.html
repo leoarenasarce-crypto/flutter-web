@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+
+<!--INICIO DE MI HEAD-->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APLICACION 3</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<!--FIN DE MI HEAD-->
+
+<!--INICIO DE MI BODY-->
+<body class="bg-black">
+
+  <!--INICIO DE MI CABECERA-->
+  <header class="bg-dark border-bottom border-primary border-opacity-25 sticky-top shadow">
+    <div class="container py-2">
+      <div class="row align-items-center g-2">
+
+        <!-- LOGO -->
+        <div class="col-6 col-md-2 d-flex align-items-center" id="logo">
+          <img src="imagenes/Flutter Logo.webp" class="img-fluid" style="max-height:52px;" alt="vuejs">
+        </div>
+
+        <!--INICIO DE MI MENU-->
+        <nav class="navbar navbar-expand-lg col-12 col-md-7 p-0">
+          <div class="container-fluid px-0">
+            <button class="navbar-toggler border-primary ms-auto" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+              aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+                <li class="nav-item">
+                  <a class="nav-link px-3 py-2 rounded-2 fw-semibold text-white-50" href="inicio.html">
+                    <i class="bi bi-house-door me-1"></i>inicio
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link px-3 py-2 rounded-2 fw-semibold text-white-50" href="historia.html">
+                    <i class="bi bi-clock-history me-1"></i>historia
+                  </a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle px-3 py-2 rounded-2 fw-semibold text-primary fw-bold" href="#" role="button"
+                    data-bs-toggle="dropdown" aria-expanded="false">
+                    <i class="bi bi-grid me-1"></i>aplicaciones
+                  </a>
+                  <ul class="dropdown-menu dropdown-menu-dark border border-primary border-opacity-25 shadow-lg">
+                    <li><a class="dropdown-item" href="aplicacion1.html"><i class="bi bi-app me-2 text-primary"></i>aplicacion1</a></li>
+                    <li><a class="dropdown-item" href="aplicacion2.html"><i class="bi bi-app me-2 text-primary"></i>aplicacion2</a></li>
+                    <li><hr class="dropdown-divider border-primary border-opacity-25"></li>
+                    <li><a class="dropdown-item" href="aplicacion3.html"><i class="bi bi-app me-2 text-primary"></i>aplicacion3</a></li>
+                  </ul>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link px-3 py-2 rounded-2 fw-semibold text-white-50" href="instalacion.html">
+                    <i class="bi bi-download me-1"></i>instalacion
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+        <!--FIN DE MI MENU-->
+
+        <!--INICIO DE MI BUSCADOR-->
+        <div class="col-6 col-md-3 d-flex align-items-center gap-3 justify-content-end">
+          <form class="d-flex" role="search">
+            <div class="input-group input-group-sm">
+              <input class="form-control bg-black border-primary border-opacity-50 text-white" type="search" placeholder="buscar..." aria-label="Search">
+              <button class="btn btn-primary btn-sm px-3" type="submit">
+                <i class="bi bi-search"></i>
+              </button>
+            </div>
+          </form>
+          <div class="d-none d-md-flex gap-2 align-items-center" id="zona-iconos">
+            <a href="https://wa.link/a6ijnx" target="_blank" title="WhatsApp"
+              class="btn btn-outline-primary btn-sm rounded-circle d-flex align-items-center justify-content-center"
+              style="width:34px;height:34px;">
+              <i class="bi bi-whatsapp"></i>
+            </a>
+            <a href="https://www.facebook.com/share/1J3y9FVNe4/" target="_blank" title="Facebook"
+              class="btn btn-outline-primary btn-sm rounded-circle d-flex align-items-center justify-content-center"
+              style="width:34px;height:34px;">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://www.instagram.com/leo_arenas_arce?igsh=M2J4MDVrNGhrbWQz" target="_blank" title="Instagram"
+              class="btn btn-outline-primary btn-sm rounded-circle d-flex align-items-center justify-content-center"
+              style="width:34px;height:34px;">
+              <i class="bi bi-instagram"></i>
+            </a>
+          </div>
+        </div>
+        <!--FIN DE MI BUSCADOR-->
+
+      </div>
+    </div>
+  </header>
+  <!--FIN DE MI CABECERA-->
+
+<!--EL INICIO DE MI MAIN -->
+<main class="container my-4">
+
+  <!-- BREADCRUMB -->
+  <nav aria-label="breadcrumb" class="mb-3">
+    <ol class="breadcrumb bg-dark bg-opacity-50 px-3 py-2 rounded-3 border border-primary border-opacity-25">
+      <li class="breadcrumb-item">
+        <a href="index.html" class="text-primary text-decoration-none">
+          <i class="bi bi-house-door me-1"></i>Inicio
+        </a>
+      </li>
+      <li class="breadcrumb-item text-white-50 active" aria-current="page">Aplicación 3</li>
+    </ol>
+  </nav>
+
+<!--INICIO DE MIS SECTIONS-->
+  <div class="row g-4">
+    <section class="col-12 col-md-8">
+      <div class="row">
+        <div class="col-12 col-lg-11 mx-auto">
+          <article class="card bg-dark border border-primary border-opacity-25 shadow-lg overflow-hidden rounded-4 mb-4">
+            <div class="ratio ratio-21x9">
+              <img src="imagenes/Foto 3.webp" class="card-img-top object-fit-cover" alt="Flutter Framework">
+              <div class="position-absolute bottom-0 start-0 w-100 p-3" style="background:linear-gradient(to top, rgba(0,0,0,0.8) 0%, transparent 100%);"></div>
+            </div>
+
+            <div class="card-body p-4 p-md-5">
+              <span class="badge bg-primary bg-opacity-25 text-primary border border-primary border-opacity-25 rounded-pill px-3 py-2 mb-3 d-inline-block fw-semibold small">
+                <i class="bi bi-stars me-1"></i> Destacado
+              </span>
+              <h2 class="card-title h1 fw-bold text-white mb-3">Aplicacion de Flutter</h2>
+
+              <p class="card-text fs-5 text-white-50 lh-base mb-4">
+                Una aplicación de notas rápidas en Flutter permite crear, editar y eliminar notas con un solo toque. Las notas se guardan localmente usando SQLite. La interfaz usa el diseño Material de Google, con tarjetas de colores y transiciones animadas entre pantallas, todo construido con los widgets nativos de Flutter.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+<!--FIN DE MIS SECTIONS-->
+
+<!--BARRA DE LA DERECHA INICIO-->
+    <aside class="col-12 col-md-4">
+
+      <!-- INFORMACIÓN -->
+      <div class="card bg-dark border border-primary border-opacity-25 shadow mb-4 rounded-4">
+        <div class="card-body p-4">
+          <h4 class="card-title fw-bold text-primary mb-3 pb-2 border-bottom border-primary border-opacity-25 d-flex align-items-center gap-2">
+            <i class="bi bi-info-circle-fill"></i> Información
+          </h4>
+          <div class="d-flex flex-column gap-2" id="menu-informacion">
+            <a href="inicio.html" class="btn btn-outline-primary text-start rounded-3 fw-semibold">
+              <i class="bi bi-house-door me-2"></i>Inicio
+            </a>
+            <a href="historia.html" class="btn btn-outline-primary text-start rounded-3 fw-semibold">
+              <i class="bi bi-clock-history me-2"></i>Historia
+            </a>
+            <a href="aplicacion.html" class="btn btn-outline-primary text-start rounded-3 fw-semibold">
+              <i class="bi bi-grid me-2"></i>Aplicaciones
+            </a>
+            <a href="instalacion.html" class="btn btn-outline-primary text-start rounded-3 fw-semibold">
+              <i class="bi bi-download me-2"></i>Instalación
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- VIDEO -->
+      <div class="card bg-dark border border-primary border-opacity-25 shadow mb-4 rounded-4">
+        <div class="card-body p-4">
+          <h4 class="card-title fw-bold text-primary mb-3 pb-2 border-bottom border-primary border-opacity-25 d-flex align-items-center gap-2">
+            <i class="bi bi-play-circle-fill"></i> Video
+          </h4>
+          <div class="ratio ratio-16x9 rounded-3 overflow-hidden border border-primary border-opacity-25">
+            <iframe src="https://www.youtube.com/embed/1gDhl4leEzA" title="Aprende Flutter en 10 minutos" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+
+      <!-- CONTACTO -->
+      <div class="card bg-dark border border-primary border-opacity-25 shadow rounded-4">
+        <div class="card-body p-4">
+          <h4 class="card-title fw-bold text-primary mb-3 pb-2 border-bottom border-primary border-opacity-25 d-flex align-items-center gap-2">
+            <i class="bi bi-envelope-fill"></i> Contacto
+          </h4>
+          <form>
+            <div class="mb-3">
+              <label for="nombre" class="form-label small text-white-50 fw-semibold text-uppercase">
+                <i class="bi bi-person me-1"></i>Nombre Completo
+              </label>
+              <input type="text" class="form-control bg-black border-secondary text-white rounded-3" id="nombre" placeholder="Ingresa tu nombre completo">
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label small text-white-50 fw-semibold text-uppercase">
+                <i class="bi bi-envelope me-1"></i>Correo Electrónico
+              </label>
+              <input type="email" class="form-control bg-black border-secondary text-white rounded-3" id="email" placeholder="Ingresa tu gmail">
+            </div>
+            <div class="mb-3">
+              <label for="telefono" class="form-label small text-white-50 fw-semibold text-uppercase">
+                <i class="bi bi-whatsapp me-1"></i>Teléfono / WhatsApp
+              </label>
+              <input type="tel" class="form-control bg-black border-secondary text-white rounded-3" id="telefono" placeholder="+591 XXXXXXXX">
+            </div>
+            <div class="d-grid mt-3">
+              <button type="submit" class="btn btn-primary fw-bold text-uppercase rounded-3 py-2">
+                <i class="bi bi-send me-2"></i>Enviar mensaje
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </aside>
+<!--FIN DE LA BARRA DE LA DERECHA-->
+
+  </div><!--FIN FILA-->
+</main>
+<!--FIN MAIN-->
+
+<!--INICIO DE PIE DE PAGINA-->
+<footer class="bg-dark border-top border-primary border-opacity-25 mt-5 pt-5 pb-4">
+  <div class="container">
+    <div class="row g-4">
+
+      <section class="col-12 col-md-4">
+        <h3 class="fw-bold text-primary mb-3 d-flex align-items-center gap-2">
+          <i class="bi bi-braces-asterisk"></i> FLUTTER
+        </h3>
+        <p class="text-white-50 lh-lg small">
+          Flutter es el SDK de UI de Google para crear aplicaciones nativas compiladas para móvil, web y escritorio desde una sola base de código. Su función principal es facilitar el desarrollo multiplataforma mediante widgets personalizables y un motor de renderizado propio.
+        </p>
+        <cite class="text-primary opacity-75 small"><i class="bi bi-robot me-1"></i>geminis IA</cite>
+      </section><!--fin fotter1-->
+
+      <section class="col-12 col-md-4">
+        <h3 class="fw-bold text-primary mb-3 d-flex align-items-center gap-2">
+          <i class="bi bi-link-45deg"></i> Información
+        </h3>
+        <div class="d-flex flex-column gap-2" id="menu-informacion-footer">
+          <a href="inicio.html" class="btn btn-outline-primary text-start rounded-3 fw-semibold">
+            <i class="bi bi-house-door me-2"></i>Inicio
+          </a>
+          <a href="historia.html" class="btn btn-outline-primary text-start rounded-3 fw-semibold">
+            <i class="bi bi-clock-history me-2"></i>Historia
+          </a>
+          <a href="aplicacion.html" class="btn btn-outline-primary text-start rounded-3 fw-semibold">
+            <i class="bi bi-grid me-2"></i>Aplicación
+          </a>
+          <a href="instalacion.html" class="btn btn-outline-primary text-start rounded-3 fw-semibold">
+            <i class="bi bi-download me-2"></i>Instalación
+          </a>
+        </div>
+      </section><!--fin fotter2-->
+
+      <section class="col-12 col-md-4">
+        <h3 class="fw-bold text-primary mb-3 d-flex align-items-center gap-2">
+          <i class="bi bi-geo-alt"></i> Mapa
+        </h3>
+        <div class="rounded-4 overflow-hidden border border-primary border-opacity-25 shadow">
+          <iframe class="w-100" style="aspect-ratio:3/2;display:block;"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3825.562611899337!2d-68.13989732567407!3d-16.497670540663737!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x915f2076af1ebd27%3A0x27a95c97aefd8f4a!2sUniversidad%20Boliviana%20De%20Inform%C3%A1tica%20Sub%20Sede%20La%20Paz!5e0!3m2!1ses!2sbo!4v1773839146344!5m2!1ses!2sbo"
+            style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </section><!--fin fotter3-->
+
+    </div>
+
+    <hr class="border-primary border-opacity-25 mt-5">
+    <div class="row">
+      <div class="col-12 text-center">
+        <small class="text-white-50">
+          <i class="bi bi-c-circle me-1 text-primary"></i>
+          Derechos Reservados &copy; 2026 <span class="text-primary fw-semibold">Jose Leandro Arenas Arce</span>
+        </small>
+      </div>
+    </div>
+
+  </div>
+</footer>
+<!--FIN DE PIE DE PAGINA-->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
